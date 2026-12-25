@@ -7,11 +7,15 @@ void Leader(int *arr, int n){
     int n1=sizeof(arr1)/sizeof(int);
     int k=0;
     for(int i=0;i<n;i++){
+        int count=0;
         for(int j=i;j<n;j++){
             if(arr[i]>arr[j]){
-                arr1[k]=arr[i];
-                k++;
+                count++;
             }
+        }
+        if(count>n-i-1){
+            arr1[k]=arr[i];
+            k++;
         }
     }
     for(int i=0;i<n1;i++){
