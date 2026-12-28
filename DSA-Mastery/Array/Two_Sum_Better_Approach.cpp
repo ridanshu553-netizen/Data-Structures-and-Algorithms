@@ -10,11 +10,12 @@ void TwoSum(int *nums, int n, int target){
         int more=target-a;
         if(mpp.find(more)!=mpp.end()){
             cout<<mpp[more]<<", "<<i;
+            return; // it is used to terminate the function once the condition is true and skip the rest of the iterations of the function.
         }
-        else{
-            mpp[a]=i;
-        }
+        
+        mpp[a]=i;
     }
+    cout<<"The Two Sum is not present in this Array";
 }
 int main(){
 
@@ -22,6 +23,6 @@ int main(){
     int nums[5]={2,6,5,8,7};
     int n=5;
     int target=14;
-    
+
     TwoSum(nums,n,target);
 }
