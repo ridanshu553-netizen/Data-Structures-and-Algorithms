@@ -2,8 +2,9 @@
 using namespace std;
 int main(){
     int s1=1;
-    for(int i=1;i<=4;i++){
-        for(int s=4;s>i;s--){
+    int n=7;
+    for(int i=1;i<=n;i++){
+        for(int s=n;s>i;s--){
             cout<<" ";
         }
         for(int j=1;j<=s1;j++){
@@ -14,4 +15,5 @@ int main(){
         cout<<endl;
     }
 
+    
 }
